@@ -1,0 +1,45 @@
+# --- [ SECURITY: API KEYS & SECRETS ] ---
+# Nunca subas estos archivos. Contienen tus claves de Gemini y CoinGecko.
+.env
+.env.local
+.env.*.local
+*.env
+*.env.local
+
+# --- [ DEPENDENCIES ] ---
+# No es necesario subir las librerías, npm install las descarga.
+node_modules/
+jspm_packages/
+
+# --- [ BUILD OUTPUTS ] ---
+# Archivos generados al compilar el proyecto.
+dist/
+dist-ssr/
+build/
+*.local
+
+# --- [ IDE & SYSTEM ] ---
+# Archivos específicos de VS Code y Windows (limpieza para tu i9).
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- [ LOGS ] ---
+# Registros de errores de npm.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- [ TYPESCRIPT & TEST ] ---
+# Archivos de caché de compilación y reportes de tests.
+*.tsbuildinfo
+coverage/
+.nyc_output
+
+# --- [ VITE ] ---
+# Archivos temporales de Vite.
+.vite/
